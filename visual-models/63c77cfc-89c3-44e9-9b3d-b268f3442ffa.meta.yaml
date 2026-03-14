@@ -1,0 +1,12 @@
+iri: 63c77cfc-89c3-44e9-9b3d-b268f3442ffa
+projectIri: 63c77cfc-89c3-44e9-9b3d-b268f3442ffa
+types:
+  - http://dataspecer.com/resources/local/visual-model
+userMetadata: {}
+metadata:
+  creationDate: 2026-03-14T09:51:44.673Z
+  modificationDate: 2026-03-14T09:52:04.670Z
+_version: 1
+_exportVersion: 2
+_exportedAt: 2026-03-14T09:52:08.923Z
+_exportedBy: http://localhost:3100
